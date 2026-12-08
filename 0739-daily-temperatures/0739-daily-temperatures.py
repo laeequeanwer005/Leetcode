@@ -7,6 +7,7 @@ class Solution:
             while st and temperatures[i] > temperatures[st[-1]]:
                 idx = st.pop()
                 res[idx] = i - idx
+
             st.append(i)
-        
+
         return res
